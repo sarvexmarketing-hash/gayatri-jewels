@@ -601,7 +601,8 @@ HOST_DIRS = sorted(
     d
     for d in os.listdir(ROOT_DIR)
     if os.path.isdir(os.path.join(ROOT_DIR, d))
-    and d not in ("web.giva.co", "_DataURI", "__pycache__")
+    and not d.startswith(".")
+    and d not in ("web.giva.co", "_DataURI", "__pycache__", "public")
 )
 
 CLIENT_SHIM = """<script data-local-server-shim="true">

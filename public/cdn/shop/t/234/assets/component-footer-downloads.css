@@ -1,0 +1,57 @@
+.footer-downloads__details {
+    margin: 0
+}
+
+.footer-downloads__summary {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    cursor: pointer;
+    list-style: none
+}
+
+.footer-downloads__summary::-webkit-details-marker {
+    display: none
+}
+
+.footer-downloads__summary .icon-caret {
+    width: .9rem;
+    height: .9rem;
+    flex-shrink: 0;
+    position: relative;
+    top: .2rem;
+    margin-left: 1rem;
+    transition: transform .2s ease
+}
+
+.footer-downloads__details[open]>.footer-downloads__summary .icon-caret {
+    transform: rotate(180deg)
+}
+
+.footer-downloads__heading {
+    margin: .8rem 0 0 .4rem;
+    padding-left: 1.2rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: rgb(var(--color-foreground))
+}
+
+.footer-downloads__list {
+    margin: .2rem 0 .6rem .4rem;
+    padding-left: 1.2rem;
+    border-left: 1px solid rgba(var(--color-foreground), .2)
+}
+
+.footer-downloads__list .list-menu__item {
+    padding-top: .4rem;
+    padding-bottom: .4rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .footer-downloads__summary .icon-caret {
+        transition: none
+    }
+}
+
+/*# sourceMappingURL=/cdn/shop/t/234/assets/component-footer-downloads.css.map?v=61054065864796862431790859183 */

@@ -1,0 +1,10 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/__stub", "destination": "/__stub.json" },
+    { "source": "/__stub/(.*)", "destination": "/__stub.json" },
+    { "source": "/sf_private_access_tokens", "destination": "/__stub.json" },
+    { "source": "/__host/asia-south1-giva-276409.cloudfunctions.net/getBestPriceCoupons", "destination": "/__host/asia-south1-giva-276409.cloudfunctions.net/getBestPriceCoupons.json" },
+    { "source": "/__host/prod-bifrost.giva-api.com/api/cart/home", "destination": "/__host/prod-bifrost.giva-api.com/api/cart/home.json" }
+  ]
+}
