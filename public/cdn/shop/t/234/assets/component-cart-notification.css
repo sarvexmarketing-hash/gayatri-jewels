@@ -123,26 +123,26 @@
 }
 
 .checkout-securely {
-    background: #e9718b;
+    background: #6d28d9;
     color: #fff;
     font-weight: 600;
     padding: 1.5rem 0
 }
 
 .checkout-securely:hover {
-    background: #fd7e9a !important
+    background: #7e22ce !important
 }
 
 .view-cart-btn {
     background: #fff;
-    border: 2px solid #e9718b;
-    color: #e9718b;
+    border: 2px solid #6d28d9;
+    color: #6d28d9;
     font-weight: 600;
     padding: 1.5rem 0
 }
 
 .view-cart-btn:hover {
-    background: #fab3c3 !important
+    background: #c4b5fd !important
 }
 
 .cart-notification-overlay {

@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Gayathri 1 Gram Gold Gift Cards">
   <defs>
-    <linearGradient id="bgMaroon" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3d0911"/>
-      <stop offset="55%" stop-color="#6e1522"/>
-      <stop offset="100%" stop-color="#4d0d16"/>
+    <linearGradient id="bgViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="55%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
     </linearGradient>
     <linearGradient id="cardGold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#c8962e"/>
       <stop offset="50%" stop-color="#f3d98b"/>
       <stop offset="100%" stop-color="#a67c3f"/>
     </linearGradient>
-    <linearGradient id="cardSilk" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fff9ec"/>
-      <stop offset="100%" stop-color="#ecdcc0"/>
+    <linearGradient id="cardLavender" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
     </linearGradient>
   </defs>
-  <rect x="24" y="16" width="1392" height="428" rx="28" fill="url(#bgMaroon)" stroke="#e5be53" stroke-width="2"/>
+  <rect x="24" y="16" width="1392" height="428" rx="28" fill="url(#bgViolet)" stroke="#d8b4fe" stroke-width="2"/>
   <g transform="translate(110, 155) rotate(-3)">
-    <rect width="340" height="205" rx="18" fill="url(#cardSilk)" stroke="#c8962e" stroke-width="2"/>
-    <text x="170" y="76" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#5c101b">GAYATHRI</text>
-    <text x="170" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#3d0911">GIFT CARD</text>
-    <text x="170" y="156" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#8f6209">Bridal Edition</text>
+    <rect width="340" height="205" rx="18" fill="url(#cardLavender)" stroke="#a855f7" stroke-width="2"/>
+    <text x="170" y="76" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#4c1d95">GAYATHRI</text>
+    <text x="170" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#2e1065">GIFT CARD</text>
+    <text x="170" y="156" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#6d28d9">Bridal Edition</text>
   </g>
   <g transform="translate(340, 72) rotate(11)">
     <rect width="360" height="215" rx="18" fill="url(#cardGold)" stroke="#fff7e2" stroke-width="2"/>
-    <text x="180" y="78" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3.5" fill="#2d080f">GAYATHRI</text>
-    <text x="180" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#3d0911">GIFT CARD</text>
-    <text x="180" y="162" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#4d0d16">1 Gram Gold</text>
+    <text x="180" y="78" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3.5" fill="#2e1065">GAYATHRI</text>
+    <text x="180" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#3b0764">GIFT CARD</text>
+    <text x="180" y="162" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#4c1d95">1 Gram Gold</text>
   </g>
-  <text x="860" y="145" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#fbe7b2">Uncertain Gifting?</text>
-  <text x="860" y="190" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#fbe7b2">Go certain with</text>
+  <text x="860" y="145" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#e9d5ff">Uncertain Gifting?</text>
+  <text x="860" y="190" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#e9d5ff">Go certain with</text>
   <text x="860" y="268" font-family="Georgia, serif" font-size="56" font-weight="700" letter-spacing="2" fill="#ffffff">GIFT CARDS</text>
-  <rect x="860" y="302" width="236" height="58" rx="29" fill="#f5d77f"/>
-  <text x="978" y="339" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" fill="#3d0911">Explore now</text>
+  <rect x="860" y="302" width="236" height="58" rx="29" fill="#f3e8ff"/>
+  <text x="978" y="339" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" fill="#3b0764">Explore now</text>
 </svg>

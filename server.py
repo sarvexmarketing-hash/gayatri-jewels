@@ -53,84 +53,85 @@ IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".ico"}
 BRAND_LOGO_SVG = b'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 48" width="212" height="48" role="img" aria-label="Gayathri Jewels">
   <defs>
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8a5a05"/>
-      <stop offset="45%" stop-color="#e5be53"/>
-      <stop offset="100%" stop-color="#a6740a"/>
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
     </linearGradient>
   </defs>
   <g transform="translate(2, 5)">
-    <polygon points="18,1 34,14 18,37 2,14" fill="#fff7e2" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linejoin="round"/>
-    <polyline points="2,14 34,14" fill="none" stroke="#8a5a05" stroke-width="1.6"/>
-    <polygon points="18,6 26,14 18,30 10,14" fill="#5c101b"/>
-    <circle cx="18" cy="14" r="3" fill="#f5d77f"/>
+    <polygon points="18,1 34,14 18,37 2,14" fill="#f5efff" stroke="url(#goldGrad)" stroke-width="2.6" stroke-linejoin="round"/>
+    <polyline points="2,14 34,14" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+    <polygon points="18,6 26,14 18,30 10,14" fill="#4c1d95"/>
+    <circle cx="18" cy="14" r="3" fill="#e9d5ff"/>
   </g>
-  <text x="44" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="24.5" font-weight="700" letter-spacing="2" fill="#4d0d16">GAYATHRI</text>
-  <text x="46" y="42" font-family="'Figtree', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="7.2" fill="#8a5a05">JEWELS</text>
+  <text x="44" y="26" font-family="Georgia, 'Times New Roman', serif" font-size="24.5" font-weight="700" letter-spacing="2" fill="#2e1065">GAYATHRI</text>
+  <text x="46" y="42" font-family="'Figtree', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="7.2" fill="#6d28d9">JEWELS</text>
 </svg>'''
 
 BRAND_FAVICON_SVG = b'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#5c101b"/>
-  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#e5be53" stroke-width="2.5"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#f5d77f">G</text>
+  <rect width="64" height="64" rx="16" fill="#3b0764"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#c084fc" stroke-width="2.5"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#f3e8ff">G</text>
 </svg>'''
 
 WORLD_OF_GAYATHRI_SVG = b'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 190" preserveAspectRatio="xMidYMid meet" role="img" aria-label="The World of Gayathri">
-  <rect width="1440" height="190" fill="#fcf8f0"/>
-  <line x1="220" y1="92" x2="430" y2="92" stroke="#c8962e" stroke-width="1.5" opacity="0.65"/>
-  <polygon points="445,92 453,84 461,92 453,100" fill="#c8962e"/>
-  <line x1="980" y1="92" x2="1220" y2="92" stroke="#c8962e" stroke-width="1.5" opacity="0.65"/>
-  <polygon points="964,92 972,84 980,92 972,100" fill="#c8962e"/>
-  <text x="720" y="102" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="1.5" fill="#5c101b">The World of Gayathri</text>
-  <text x="720" y="140" text-anchor="middle" font-family="'Figtree', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4.5" fill="#9c6b08">1 GRAM GOLD &#x2022; TEMPLE &#x2022; BRIDAL COLLECTIONS</text>
+  <rect width="1440" height="190" fill="#faf7fe"/>
+  <line x1="220" y1="92" x2="430" y2="92" stroke="#7e22ce" stroke-width="1.5" opacity="0.55"/>
+  <polygon points="445,92 453,84 461,92 453,100" fill="#7e22ce"/>
+  <line x1="980" y1="92" x2="1220" y2="92" stroke="#7e22ce" stroke-width="1.5" opacity="0.55"/>
+  <polygon points="964,92 972,84 980,92 972,100" fill="#7e22ce"/>
+  <text x="720" y="102" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" letter-spacing="1.5" fill="#3b0764">The World of Gayathri</text>
+  <text x="720" y="140" text-anchor="middle" font-family="'Figtree', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4.5" fill="#6d28d9">1 GRAM GOLD &#x2022; TEMPLE &#x2022; BRIDAL COLLECTIONS</text>
 </svg>'''
 
 GAYATHRI_GIFTCARDS_SVG = b'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Gayathri 1 Gram Gold Gift Cards">
   <defs>
-    <linearGradient id="bgMaroon" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3d0911"/>
-      <stop offset="55%" stop-color="#6e1522"/>
-      <stop offset="100%" stop-color="#4d0d16"/>
+    <linearGradient id="bgViolet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="55%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
     </linearGradient>
     <linearGradient id="cardGold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#c8962e"/>
       <stop offset="50%" stop-color="#f3d98b"/>
       <stop offset="100%" stop-color="#a67c3f"/>
     </linearGradient>
-    <linearGradient id="cardSilk" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fff9ec"/>
-      <stop offset="100%" stop-color="#ecdcc0"/>
+    <linearGradient id="cardLavender" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
     </linearGradient>
   </defs>
-  <rect x="24" y="16" width="1392" height="428" rx="28" fill="url(#bgMaroon)" stroke="#e5be53" stroke-width="2"/>
+  <rect x="24" y="16" width="1392" height="428" rx="28" fill="url(#bgViolet)" stroke="#d8b4fe" stroke-width="2"/>
   <g transform="translate(110, 155) rotate(-3)">
-    <rect width="340" height="205" rx="18" fill="url(#cardSilk)" stroke="#c8962e" stroke-width="2"/>
-    <text x="170" y="76" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#5c101b">GAYATHRI</text>
-    <text x="170" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#3d0911">GIFT CARD</text>
-    <text x="170" y="156" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#8f6209">Bridal Edition</text>
+    <rect width="340" height="205" rx="18" fill="url(#cardLavender)" stroke="#a855f7" stroke-width="2"/>
+    <text x="170" y="76" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#4c1d95">GAYATHRI</text>
+    <text x="170" y="114" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#2e1065">GIFT CARD</text>
+    <text x="170" y="156" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#6d28d9">Bridal Edition</text>
   </g>
   <g transform="translate(340, 72) rotate(11)">
     <rect width="360" height="215" rx="18" fill="url(#cardGold)" stroke="#fff7e2" stroke-width="2"/>
-    <text x="180" y="78" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3.5" fill="#2d080f">GAYATHRI</text>
-    <text x="180" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#3d0911">GIFT CARD</text>
-    <text x="180" y="162" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#4d0d16">1 Gram Gold</text>
+    <text x="180" y="78" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3.5" fill="#2e1065">GAYATHRI</text>
+    <text x="180" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#3b0764">GIFT CARD</text>
+    <text x="180" y="162" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="24" fill="#4c1d95">1 Gram Gold</text>
   </g>
-  <text x="860" y="145" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#fbe7b2">Uncertain Gifting?</text>
-  <text x="860" y="190" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#fbe7b2">Go certain with</text>
+  <text x="860" y="145" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#e9d5ff">Uncertain Gifting?</text>
+  <text x="860" y="190" font-family="'Figtree', Arial, sans-serif" font-size="30" font-weight="500" fill="#e9d5ff">Go certain with</text>
   <text x="860" y="268" font-family="Georgia, serif" font-size="56" font-weight="700" letter-spacing="2" fill="#ffffff">GIFT CARDS</text>
-  <rect x="860" y="302" width="236" height="58" rx="29" fill="#f5d77f"/>
-  <text x="978" y="339" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" fill="#3d0911">Explore now</text>
+  <rect x="860" y="302" width="236" height="58" rx="29" fill="#f3e8ff"/>
+  <text x="978" y="339" text-anchor="middle" font-family="'Figtree', Arial, sans-serif" font-size="22" font-weight="700" fill="#3b0764">Explore now</text>
 </svg>'''
 
 CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   :root {
-    --gj-maroon: #5c101b;
-    --gj-maroon-dark: #3d0911;
+    --gj-violet: #4c1d95;
+    --gj-violet-dark: #2e1065;
+    --gj-violet-mid: #6d28d9;
+    --gj-violet-bright: #a855f7;
     --gj-gold: #c8962e;
     --gj-gold-bright: #e5be53;
-    --gj-gold-deep: #8f6209;
-    --gj-ivory: #fcf8f0;
-    --gj-sandal: #f5ebd9;
-    --gj-border: rgba(200, 150, 46, 0.34);
+    --gj-ivory: #faf8fe;
+    --gj-lavender: #f2ebfc;
+    --gj-border: rgba(126, 34, 206, 0.25);
   }
 
   html, body {
@@ -140,7 +141,7 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
 
   body {
     background-color: var(--gj-ivory) !important;
-    color: #2b1812;
+    color: #211630;
   }
 
   body > *,
@@ -160,32 +161,32 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     max-width: 100%;
   }
 
-  /* Traditional serif display headings in deep temple maroon */
+  /* Traditional serif display headings in royal violet */
   main h1, main h2, main .title, main .rich-text__heading {
     font-family: Georgia, "Times New Roman", serif !important;
     letter-spacing: 0.02em;
-    color: var(--gj-maroon);
+    color: var(--gj-violet-dark);
   }
 
-  /* Soft champagne-gold announcement bar matching the clean homepage top strip */
+  /* Soft lavender-violet announcement bar */
   .announcement-bar-section,
   .announcement-bar,
   .utility-bar {
-    background: linear-gradient(90deg, #f3e2be 0%, #ead09b 50%, #f3e2be 100%) !important;
-    color: #3d0911 !important;
-    border-bottom: 1px solid rgba(184, 134, 11, 0.35);
+    background: linear-gradient(90deg, #ede4fa 0%, #dfd0f7 50%, #ede4fa 100%) !important;
+    color: #2e1065 !important;
+    border-bottom: 1px solid rgba(109, 40, 217, 0.25);
   }
   .announcement-bar__message,
   .announcement-bar__message span,
   .announcement-bar__link {
-    color: #3d0911 !important;
+    color: #2e1065 !important;
     font-weight: 600;
     letter-spacing: 0.02em;
   }
 
-  /* Clean ivory sticky header with 22K gold hairline */
+  /* Clean sticky header with violet hairline */
   .header-wrapper {
-    background: rgba(255, 253, 249, 0.96) !important;
+    background: rgba(250, 248, 254, 0.96) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--gj-border) !important;
@@ -193,10 +194,10 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   .header__menu-item,
   .header__icon,
   .header_pincode_box_subhead {
-    color: #2b1812 !important;
+    color: #2e1065 !important;
   }
   .header__menu-item:hover {
-    color: var(--gj-maroon) !important;
+    color: var(--gj-violet-mid) !important;
   }
   .header__heading-link {
     display: inline-flex !important;
@@ -283,36 +284,42 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   header .field__input {
     border-radius: 8px !important;
     background: #ffffff !important;
-    border: 1px solid rgba(200, 150, 46, 0.45) !important;
+    border: 1px solid rgba(109, 40, 217, 0.35) !important;
   }
 
   /* Store Switcher Tabs (1 Gram Gold | Bridal & Temple | Antique & Matte) */
   .gold-silver-toggle-border {
-    background: linear-gradient(90deg, #b8860b 0%, #e5be53 50%, #9c6b08 100%) !important;
+    background: linear-gradient(90deg, #581c87 0%, #a855f7 50%, #4c1d95 100%) !important;
   }
   .gold-silver-toggle .slider {
-    background: linear-gradient(135deg, #6e1522 0%, #4d0d16 100%) !important;
+    background: linear-gradient(135deg, #6d28d9 0%, #3b0764 100%) !important;
   }
   .collection-card-wrapper .card__inner {
-    border: 1px solid rgba(200, 150, 46, 0.28);
+    border: 1px solid rgba(126, 34, 206, 0.22);
     border-radius: 14px !important;
   }
 
-  /* Alternating warm sandalwood section bands */
+  /* Shift pink graphic category tiles (Best Sellers & Fresh Drops) to violet */
+  .collection-card-wrapper img[src*="Bestsellers"],
+  .collection-card-wrapper img[src*="fresh_drops"] {
+    filter: hue-rotate(-72deg) saturate(1.18);
+  }
+
+  /* Alternating soft lavender section bands */
   #shopify-section-template--23960226005154__featured_collection_iVVqEr,
   #shopify-section-template--23960226005154__multicolumn_DchMeK,
   #shopify-section-template--23960226005154__featured_collection_qg4aCp {
-    background: var(--gj-sandal) !important;
+    background: var(--gj-lavender) !important;
     padding-top: 18px;
     padding-bottom: 24px;
-    border-top: 1px solid rgba(200, 150, 46, 0.25);
-    border-bottom: 1px solid rgba(200, 150, 46, 0.25);
+    border-top: 1px solid rgba(126, 34, 206, 0.16);
+    border-bottom: 1px solid rgba(126, 34, 206, 0.16);
   }
 
-  /* 1 Gram Gold boutique product cards */
+  /* Violet boutique product cards */
   .product-card-wrapper .card {
-    background: #fffdf9 !important;
-    border: 1px solid rgba(200, 150, 46, 0.34) !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(126, 34, 206, 0.22) !important;
     border-radius: 16px !important;
     padding: 10px !important;
     position: relative;
@@ -320,8 +327,8 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   }
   .product-card-wrapper .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 14px 32px rgba(143, 98, 9, 0.16) !important;
-    border-color: var(--gj-gold) !important;
+    box-shadow: 0 14px 32px rgba(76, 29, 149, 0.14) !important;
+    border-color: var(--gj-violet-mid) !important;
   }
   .product-card-wrapper .card__inner {
     border-radius: 12px !important;
@@ -333,14 +340,14 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     top: 8px;
     left: 8px;
     z-index: 3;
-    background: linear-gradient(135deg, #8f6209 0%, #e5be53 55%, #b8860b 100%);
-    color: #2d080f;
+    background: linear-gradient(135deg, #4c1d95 0%, #7e22ce 100%);
+    color: #faf5ff;
     font-size: 9.5px;
     font-weight: 800;
     letter-spacing: 0.08em;
     padding: 3px 8px;
     border-radius: 999px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 2px 8px rgba(46, 16, 101, 0.25);
     pointer-events: none;
   }
   .collection-card-wrapper .card {
@@ -351,13 +358,13 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     transform: translateY(-3px);
   }
 
-  /* Maroon + 22K Gold CTA buttons */
+  /* Royal Violet CTA buttons */
   .quick-add__submit,
   .product-card-wrapper .button--secondary,
   .collection__view-all .button {
-    background: linear-gradient(135deg, #6e1522 0%, #4d0d16 100%) !important;
-    color: #fff6e0 !important;
-    border: 1px solid var(--gj-gold-bright) !important;
+    background: linear-gradient(135deg, #6d28d9 0%, #3b0764 100%) !important;
+    color: #faf5ff !important;
+    border: 1px solid #a855f7 !important;
     border-radius: 999px !important;
     font-weight: 600 !important;
     letter-spacing: 0.03em;
@@ -366,13 +373,13 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   .quick-add__submit:hover,
   .product-card-wrapper .button--secondary:hover,
   .collection__view-all .button:hover {
-    background: linear-gradient(135deg, #9c6b08 0%, #d4af37 100%) !important;
-    color: #2d080f !important;
+    background: linear-gradient(135deg, #7e22ce 0%, #581c87 100%) !important;
+    color: #ffffff !important;
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.28);
+    box-shadow: 0 6px 16px rgba(109, 40, 217, 0.28);
   }
 
-  /* 1 Gram Gold quick filter pills */
+  /* Violet quick filter pills */
   .gj-filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -384,9 +391,9 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
   }
   .gj-filter-pill {
     appearance: none;
-    background: #fffdf8;
-    color: var(--gj-maroon);
-    border: 1px solid rgba(200, 150, 46, 0.55);
+    background: #ffffff;
+    color: var(--gj-violet-dark);
+    border: 1px solid rgba(126, 34, 206, 0.4);
     border-radius: 999px;
     padding: 8px 18px;
     font-size: 13px;
@@ -395,14 +402,14 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     transition: all 0.2s ease;
   }
   .gj-filter-pill:hover {
-    border-color: var(--gj-gold-deep);
-    background: #faeed7;
+    border-color: var(--gj-violet-mid);
+    background: #f3e8ff;
   }
   .gj-filter-pill.is-active {
-    background: linear-gradient(135deg, #5c101b 0%, #7a1927 100%);
-    color: #fbe7b2;
-    border-color: var(--gj-gold-bright);
-    box-shadow: 0 6px 16px rgba(92, 16, 27, 0.2);
+    background: linear-gradient(135deg, #581c87 0%, #3b0764 100%);
+    color: #f3e8ff;
+    border-color: #a855f7;
+    box-shadow: 0 6px 16px rgba(59, 7, 100, 0.22);
   }
 
   /* Toast notification */
@@ -410,9 +417,9 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     position: fixed;
     bottom: 24px;
     right: 24px;
-    background: #3d0911;
-    color: #fff6e0;
-    border: 1.5px solid var(--gj-gold-bright);
+    background: #2e1065;
+    color: #faf5ff;
+    border: 1.5px solid #c084fc;
     padding: 12px 20px;
     border-radius: 12px;
     font-size: 13.5px;
@@ -429,37 +436,37 @@ CUSTOM_UI_STYLE = """<style id="gayathri-custom-ui">
     transform: translateY(0);
   }
 
-  /* Regal maroon & gold footer */
+  /* Deep royal violet footer */
   .footer,
   .shopify-section-group-footer-group {
-    background: #2d080f !important;
-    color: #f6ead7 !important;
-    border-top: 2px solid var(--gj-gold);
+    background: #240b47 !important;
+    color: #efe8fa !important;
+    border-top: 2px solid #9333ea;
   }
   .footer__content-top,
   .footer__content-bottom {
     background: transparent !important;
-    border-color: rgba(229, 190, 83, 0.24) !important;
+    border-color: rgba(192, 132, 252, 0.24) !important;
   }
   .footer-block__heading,
   .footer h2,
   .footer strong {
-    color: #f5d77f !important;
+    color: #e9d5ff !important;
   }
   .footer a,
   .footer p,
   .footer li,
   .footer small,
   .footer .copyright__content {
-    color: #eddcc4 !important;
+    color: #ddd2f0 !important;
   }
   .footer a:hover {
-    color: #f5d77f !important;
+    color: #e9d5ff !important;
   }
   .footer .newsletter-form__field-wrapper .field__input {
     background: rgba(255, 255, 255, 0.08) !important;
     color: #ffffff !important;
-    border: 1px solid rgba(229, 190, 83, 0.5) !important;
+    border: 1px solid rgba(192, 132, 252, 0.5) !important;
     border-radius: 10px !important;
   }
 </style>"""
@@ -697,6 +704,33 @@ CLIENT_SHIM = """<script data-local-server-shim="true">
 </script>"""
 
 
+PINK_TO_VIOLET_MAP = {
+    "#e9718b": "#6d28d9",
+    "#e9708a": "#6d28d9",
+    "#bc4263": "#581c87",
+    "#fd7e9a": "#7e22ce",
+    "#c8617f": "#6d28d9",
+    "#8c2241": "#4c1d95",
+    "#5a1a31": "#3b0764",
+    "#fdcdd5": "#ddd0f5",
+    "#ffdde4": "#f3ebfc",
+    "#fdd0da": "#e9dcf9",
+    "#ffd1d1": "#ede4fa",
+    "#fab3c3": "#c4b5fd",
+    "#fff6f6": "#f8f5fe",
+    "#fff2f2": "#f5effd",
+    "#fff4f2": "#f3ebfc",
+    "#fdeddd": "#f3ebfc",
+    "#ffe3d3": "#ebe1f9",
+}
+
+
+def replace_pink_with_violet(text: str) -> str:
+    for pink, violet in PINK_TO_VIOLET_MAP.items():
+        text = re.sub(re.escape(pink), violet, text, flags=re.IGNORECASE)
+    return text
+
+
 def apply_brand_rename(content: str) -> str:
     """Rebrand all visible storefront copy, metadata, and logo assets to Gayathri (1 Gram Gold)."""
     # Header logo <img> -> custom Gayathri 1 Gram Gold SVG wordmark
@@ -771,7 +805,8 @@ def build_rewritten_index() -> bytes:
     with open(index_path, "r", encoding="utf-8", errors="replace") as f:
         content = f.read()
 
-    # Apply Gayatri Jewls branding before URL rewriting
+    # Apply Gayathri branding and violet color shift before URL rewriting
+    content = replace_pink_with_violet(content)
     content = apply_brand_rename(content)
 
     # Remove CustomFit anti-flicker preinit hiding so page displays immediately
@@ -996,6 +1031,8 @@ class GivaSiteHandler(http.server.BaseHTTPRequestHandler):
             mime = guess_mime(target_file, data)
             if target_file.endswith("product-form.js"):
                 data = data.replace(b'"GIVA Jewelry"', b'"Gayathri 1 Gram Gold"')
+            elif target_file.endswith(".css"):
+                data = replace_pink_with_violet(data.decode("utf-8", errors="replace")).encode("utf-8")
             self.send_bytes(200, mime, data)
             return
 

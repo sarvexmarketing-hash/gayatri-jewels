@@ -67,7 +67,7 @@ cart-remove-button .button:before {
 }
 
 #cart-promises .tag-seperator {
-    color: #e9718b;
+    color: #6d28d9;
     line-height: 2rem;
     font-size: 1.3rem
 }
@@ -189,7 +189,7 @@ cart-remove-button .button:before {
 }
 
 .cart-item .cart-item-actions move-to-wishlist-button .button:hover {
-    background: #ffdde45e;
+    background: #f3ebfc5e;
     color: #000
 }
 
@@ -261,12 +261,12 @@ cart-remove-button .icon-remove {
 }
 
 .quantity-minus {
-    border: 1.18px solid #e9708a !important;
-    color: #e9708a !important
+    border: 1.18px solid #6d28d9 !important;
+    color: #6d28d9 !important
 }
 
 .quantity-plus {
-    background: #e9708a !important;
+    background: #6d28d9 !important;
     border: 0 !important;
     color: #fff
 }
@@ -437,12 +437,12 @@ cart-remove-button .icon-remove {
 
 .ctas-overlay .remove-btn {
     background: #fff;
-    color: #e9718b;
-    border: 1px solid #e9718b
+    color: #6d28d9;
+    border: 1px solid #6d28d9
 }
 
 .ctas-overlay .wishlist-btn {
-    background: #e9718b;
+    background: #6d28d9;
     color: #fff;
     border: 0 !important
 }
@@ -464,9 +464,9 @@ cart-remove-button .icon-remove {
 }
 
 .ctas-overlay .remove-btn:hover {
-    color: #e9718b !important;
+    color: #6d28d9 !important;
     background: #fff;
-    border: 1px slid #e9718b
+    border: 1px slid #6d28d9
 }
 
 #product-option-circle {
@@ -964,7 +964,7 @@ special-offers::-webkit-scrollbar {
 
 #Line-item-error-box button {
     color: #fff;
-    background-color: #e9718b;
+    background-color: #6d28d9;
     padding: .5rem 5rem;
     font-size: 1.7rem
 }
@@ -979,7 +979,7 @@ special-offers::-webkit-scrollbar {
 
 .free-gift,
 .free-gift-last-tr {
-    background: #fff2f2
+    background: #f5effd
 }
 
 .free-gift-last-tr td {
@@ -987,7 +987,7 @@ special-offers::-webkit-scrollbar {
 }
 
 .free-gift-label {
-    background: #e9718b;
+    background: #6d28d9;
     color: #fff;
     width: fit-content;
     position: absolute;
@@ -1120,7 +1120,7 @@ special-offers::-webkit-scrollbar {
 }
 
 .letter-switch.active {
-    background-color: #e9708a
+    background-color: #6d28d9
 }
 
 .letter-switch.active:before {
@@ -1284,7 +1284,7 @@ special-offers::-webkit-scrollbar {
         font-size: 1.5rem
     }
     .free-gift {
-        background: #fff2f2;
+        background: #f5effd;
         padding: 1.5rem 1.5rem .8rem
     }
     .free-gift-last-tr {

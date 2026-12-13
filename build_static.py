@@ -31,7 +31,7 @@ def main():
         else:
             shutil.copy2(src, dst)
 
-    # Patch product-form.js brand string
+    # Patch product-form.js brand string and shift pink CSS colors to violet
     pf_path = os.path.join(PUBLIC_DIR, "cdn/shop/t/234/assets/product-form.js")
     if os.path.isfile(pf_path):
         with open(pf_path, "r", encoding="utf-8", errors="replace") as f:
@@ -39,6 +39,17 @@ def main():
         pf = pf.replace('"GIVA Jewelry"', '"Gayathri Jewels"')
         with open(pf_path, "w", encoding="utf-8") as f:
             f.write(pf)
+
+    for root_walk, _, files_walk in os.walk(os.path.join(PUBLIC_DIR, "cdn")):
+        for fname in files_walk:
+            if fname.endswith(".css"):
+                cp = os.path.join(root_walk, fname)
+                with open(cp, "r", encoding="utf-8", errors="replace") as f:
+                    css = f.read()
+                css_violet = server.replace_pink_with_violet(css)
+                if css_violet != css:
+                    with open(cp, "w", encoding="utf-8") as f:
+                        f.write(css_violet)
 
     # 2. Copy third-party saved host directories under public/__host/<host>/
     host_root = os.path.join(PUBLIC_DIR, "__host")
@@ -158,12 +169,12 @@ def main():
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Gayathri Jewels</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #fcf8f0; color: #2b1812; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
-    .card { background: #fffdf9; border: 1.5px solid rgba(200,150,46,0.4); border-radius: 14px; padding: 36px 40px; max-width: 480px; text-align: center; box-shadow: 0 10px 32px rgba(92,16,27,0.08); }
-    h1 { font-size: 20px; margin: 0 0 10px; color: #5c101b; font-family: Georgia, serif; }
-    p { font-size: 14px; color: #5c4536; line-height: 1.5; margin: 0 0 22px; }
-    a.btn { display: inline-block; background: #5c101b; color: #fbe7b2; border: 1px solid #e5be53; text-decoration: none; padding: 11px 22px; border-radius: 999px; font-weight: 600; font-size: 14px; }
-    a.btn:hover { background: #7a1927; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #faf8fe; color: #211630; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .card { background: #ffffff; border: 1.5px solid rgba(126,34,206,0.3); border-radius: 14px; padding: 36px 40px; max-width: 480px; text-align: center; box-shadow: 0 10px 32px rgba(76,29,149,0.1); }
+    h1 { font-size: 20px; margin: 0 0 10px; color: #3b0764; font-family: Georgia, serif; }
+    p { font-size: 14px; color: #4c3b63; line-height: 1.5; margin: 0 0 22px; }
+    a.btn { display: inline-block; background: #4c1d95; color: #f3e8ff; border: 1px solid #a855f7; text-decoration: none; padding: 11px 22px; border-radius: 999px; font-weight: 600; font-size: 14px; }
+    a.btn:hover { background: #6d28d9; }
   </style>
 </head>
 <body>

@@ -1870,7 +1870,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: #e9718b;
+            background: #6d28d9;
             position: relative;
             cursor: pointer;
             padding: 5px 30px;
@@ -1969,7 +1969,7 @@
             right: 0;
             justify-content: center;
             align-items: center;
-            background: #e9718b;
+            background: #6d28d9;
             border-radius: 5px;
         }
 
@@ -2977,7 +2977,7 @@
 
         .color-accent-2 {
             --color-background: 253, 208, 218;
-            --gradient-background: #fdd0da;
+            --gradient-background: #e9dcf9;
             --color-foreground: 0, 0, 0;
             --color-shadow: 18, 18, 18;
             --color-button: 179, 3, 8;
@@ -2993,7 +2993,7 @@
 
         .color-scheme-44c8698e-3b7e-48a1-aba3-e070608bb25e {
             --color-background: 255, 209, 209;
-            --gradient-background: #ffd1d1;
+            --gradient-background: #ede4fa;
             --color-foreground: 18, 18, 18;
             --color-shadow: 18, 18, 18;
             --color-button: 255, 255, 255;
@@ -4838,14 +4838,15 @@
     <meta name="request-id" content="e4896521-8396-47e8-9ad4-aef266996ac8-1797175127">
 <style id="gayathri-custom-ui">
   :root {
-    --gj-maroon: #5c101b;
-    --gj-maroon-dark: #3d0911;
+    --gj-violet: #4c1d95;
+    --gj-violet-dark: #2e1065;
+    --gj-violet-mid: #6d28d9;
+    --gj-violet-bright: #a855f7;
     --gj-gold: #c8962e;
     --gj-gold-bright: #e5be53;
-    --gj-gold-deep: #8f6209;
-    --gj-ivory: #fcf8f0;
-    --gj-sandal: #f5ebd9;
-    --gj-border: rgba(200, 150, 46, 0.34);
+    --gj-ivory: #faf8fe;
+    --gj-lavender: #f2ebfc;
+    --gj-border: rgba(126, 34, 206, 0.25);
   }
 
   html, body {
@@ -4855,7 +4856,7 @@
 
   body {
     background-color: var(--gj-ivory) !important;
-    color: #2b1812;
+    color: #211630;
   }
 
   body > *,
@@ -4875,32 +4876,32 @@
     max-width: 100%;
   }
 
-  /* Traditional serif display headings in deep temple maroon */
+  /* Traditional serif display headings in royal violet */
   main h1, main h2, main .title, main .rich-text__heading {
     font-family: Georgia, "Times New Roman", serif !important;
     letter-spacing: 0.02em;
-    color: var(--gj-maroon);
+    color: var(--gj-violet-dark);
   }
 
-  /* Soft champagne-gold announcement bar matching the clean homepage top strip */
+  /* Soft lavender-violet announcement bar */
   .announcement-bar-section,
   .announcement-bar,
   .utility-bar {
-    background: linear-gradient(90deg, #f3e2be 0%, #ead09b 50%, #f3e2be 100%) !important;
-    color: #3d0911 !important;
-    border-bottom: 1px solid rgba(184, 134, 11, 0.35);
+    background: linear-gradient(90deg, #ede4fa 0%, #dfd0f7 50%, #ede4fa 100%) !important;
+    color: #2e1065 !important;
+    border-bottom: 1px solid rgba(109, 40, 217, 0.25);
   }
   .announcement-bar__message,
   .announcement-bar__message span,
   .announcement-bar__link {
-    color: #3d0911 !important;
+    color: #2e1065 !important;
     font-weight: 600;
     letter-spacing: 0.02em;
   }
 
-  /* Clean ivory sticky header with 22K gold hairline */
+  /* Clean sticky header with violet hairline */
   .header-wrapper {
-    background: rgba(255, 253, 249, 0.96) !important;
+    background: rgba(250, 248, 254, 0.96) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--gj-border) !important;
@@ -4908,10 +4909,10 @@
   .header__menu-item,
   .header__icon,
   .header_pincode_box_subhead {
-    color: #2b1812 !important;
+    color: #2e1065 !important;
   }
   .header__menu-item:hover {
-    color: var(--gj-maroon) !important;
+    color: var(--gj-violet-mid) !important;
   }
   .header__heading-link {
     display: inline-flex !important;
@@ -4998,36 +4999,42 @@
   header .field__input {
     border-radius: 8px !important;
     background: #ffffff !important;
-    border: 1px solid rgba(200, 150, 46, 0.45) !important;
+    border: 1px solid rgba(109, 40, 217, 0.35) !important;
   }
 
   /* Store Switcher Tabs (1 Gram Gold | Bridal & Temple | Antique & Matte) */
   .gold-silver-toggle-border {
-    background: linear-gradient(90deg, #b8860b 0%, #e5be53 50%, #9c6b08 100%) !important;
+    background: linear-gradient(90deg, #581c87 0%, #a855f7 50%, #4c1d95 100%) !important;
   }
   .gold-silver-toggle .slider {
-    background: linear-gradient(135deg, #6e1522 0%, #4d0d16 100%) !important;
+    background: linear-gradient(135deg, #6d28d9 0%, #3b0764 100%) !important;
   }
   .collection-card-wrapper .card__inner {
-    border: 1px solid rgba(200, 150, 46, 0.28);
+    border: 1px solid rgba(126, 34, 206, 0.22);
     border-radius: 14px !important;
   }
 
-  /* Alternating warm sandalwood section bands */
+  /* Shift pink graphic category tiles (Best Sellers & Fresh Drops) to violet */
+  .collection-card-wrapper img[src*="Bestsellers"],
+  .collection-card-wrapper img[src*="fresh_drops"] {
+    filter: hue-rotate(-72deg) saturate(1.18);
+  }
+
+  /* Alternating soft lavender section bands */
   #shopify-section-template--23960226005154__featured_collection_iVVqEr,
   #shopify-section-template--23960226005154__multicolumn_DchMeK,
   #shopify-section-template--23960226005154__featured_collection_qg4aCp {
-    background: var(--gj-sandal) !important;
+    background: var(--gj-lavender) !important;
     padding-top: 18px;
     padding-bottom: 24px;
-    border-top: 1px solid rgba(200, 150, 46, 0.25);
-    border-bottom: 1px solid rgba(200, 150, 46, 0.25);
+    border-top: 1px solid rgba(126, 34, 206, 0.16);
+    border-bottom: 1px solid rgba(126, 34, 206, 0.16);
   }
 
-  /* 1 Gram Gold boutique product cards */
+  /* Violet boutique product cards */
   .product-card-wrapper .card {
-    background: #fffdf9 !important;
-    border: 1px solid rgba(200, 150, 46, 0.34) !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(126, 34, 206, 0.22) !important;
     border-radius: 16px !important;
     padding: 10px !important;
     position: relative;
@@ -5035,8 +5042,8 @@
   }
   .product-card-wrapper .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 14px 32px rgba(143, 98, 9, 0.16) !important;
-    border-color: var(--gj-gold) !important;
+    box-shadow: 0 14px 32px rgba(76, 29, 149, 0.14) !important;
+    border-color: var(--gj-violet-mid) !important;
   }
   .product-card-wrapper .card__inner {
     border-radius: 12px !important;
@@ -5048,14 +5055,14 @@
     top: 8px;
     left: 8px;
     z-index: 3;
-    background: linear-gradient(135deg, #8f6209 0%, #e5be53 55%, #b8860b 100%);
-    color: #2d080f;
+    background: linear-gradient(135deg, #4c1d95 0%, #7e22ce 100%);
+    color: #faf5ff;
     font-size: 9.5px;
     font-weight: 800;
     letter-spacing: 0.08em;
     padding: 3px 8px;
     border-radius: 999px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 2px 8px rgba(46, 16, 101, 0.25);
     pointer-events: none;
   }
   .collection-card-wrapper .card {
@@ -5066,13 +5073,13 @@
     transform: translateY(-3px);
   }
 
-  /* Maroon + 22K Gold CTA buttons */
+  /* Royal Violet CTA buttons */
   .quick-add__submit,
   .product-card-wrapper .button--secondary,
   .collection__view-all .button {
-    background: linear-gradient(135deg, #6e1522 0%, #4d0d16 100%) !important;
-    color: #fff6e0 !important;
-    border: 1px solid var(--gj-gold-bright) !important;
+    background: linear-gradient(135deg, #6d28d9 0%, #3b0764 100%) !important;
+    color: #faf5ff !important;
+    border: 1px solid #a855f7 !important;
     border-radius: 999px !important;
     font-weight: 600 !important;
     letter-spacing: 0.03em;
@@ -5081,13 +5088,13 @@
   .quick-add__submit:hover,
   .product-card-wrapper .button--secondary:hover,
   .collection__view-all .button:hover {
-    background: linear-gradient(135deg, #9c6b08 0%, #d4af37 100%) !important;
-    color: #2d080f !important;
+    background: linear-gradient(135deg, #7e22ce 0%, #581c87 100%) !important;
+    color: #ffffff !important;
     transform: translateY(-1px);
-    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.28);
+    box-shadow: 0 6px 16px rgba(109, 40, 217, 0.28);
   }
 
-  /* 1 Gram Gold quick filter pills */
+  /* Violet quick filter pills */
   .gj-filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -5099,9 +5106,9 @@
   }
   .gj-filter-pill {
     appearance: none;
-    background: #fffdf8;
-    color: var(--gj-maroon);
-    border: 1px solid rgba(200, 150, 46, 0.55);
+    background: #ffffff;
+    color: var(--gj-violet-dark);
+    border: 1px solid rgba(126, 34, 206, 0.4);
     border-radius: 999px;
     padding: 8px 18px;
     font-size: 13px;
@@ -5110,14 +5117,14 @@
     transition: all 0.2s ease;
   }
   .gj-filter-pill:hover {
-    border-color: var(--gj-gold-deep);
-    background: #faeed7;
+    border-color: var(--gj-violet-mid);
+    background: #f3e8ff;
   }
   .gj-filter-pill.is-active {
-    background: linear-gradient(135deg, #5c101b 0%, #7a1927 100%);
-    color: #fbe7b2;
-    border-color: var(--gj-gold-bright);
-    box-shadow: 0 6px 16px rgba(92, 16, 27, 0.2);
+    background: linear-gradient(135deg, #581c87 0%, #3b0764 100%);
+    color: #f3e8ff;
+    border-color: #a855f7;
+    box-shadow: 0 6px 16px rgba(59, 7, 100, 0.22);
   }
 
   /* Toast notification */
@@ -5125,9 +5132,9 @@
     position: fixed;
     bottom: 24px;
     right: 24px;
-    background: #3d0911;
-    color: #fff6e0;
-    border: 1.5px solid var(--gj-gold-bright);
+    background: #2e1065;
+    color: #faf5ff;
+    border: 1.5px solid #c084fc;
     padding: 12px 20px;
     border-radius: 12px;
     font-size: 13.5px;
@@ -5144,37 +5151,37 @@
     transform: translateY(0);
   }
 
-  /* Regal maroon & gold footer */
+  /* Deep royal violet footer */
   .footer,
   .shopify-section-group-footer-group {
-    background: #2d080f !important;
-    color: #f6ead7 !important;
-    border-top: 2px solid var(--gj-gold);
+    background: #240b47 !important;
+    color: #efe8fa !important;
+    border-top: 2px solid #9333ea;
   }
   .footer__content-top,
   .footer__content-bottom {
     background: transparent !important;
-    border-color: rgba(229, 190, 83, 0.24) !important;
+    border-color: rgba(192, 132, 252, 0.24) !important;
   }
   .footer-block__heading,
   .footer h2,
   .footer strong {
-    color: #f5d77f !important;
+    color: #e9d5ff !important;
   }
   .footer a,
   .footer p,
   .footer li,
   .footer small,
   .footer .copyright__content {
-    color: #eddcc4 !important;
+    color: #ddd2f0 !important;
   }
   .footer a:hover {
-    color: #f5d77f !important;
+    color: #e9d5ff !important;
   }
   .footer .newsletter-form__field-wrapper .field__input {
     background: rgba(255, 255, 255, 0.08) !important;
     color: #ffffff !important;
-    border: 1px solid rgba(229, 190, 83, 0.5) !important;
+    border: 1px solid rgba(192, 132, 252, 0.5) !important;
     border-radius: 10px !important;
   }
 </style>
@@ -16633,7 +16640,7 @@
                                                 </span>
                                                 <span class="account-icon account-icon--user" hidden>
                     <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M24.9307 20.129L24.93 20.1286C22.7184 18.6172 19.4113 18.1863 15 18.1863C10.5888 18.1863 7.29947 18.6005 5.0526 20.1284L5.05115 20.1294C3.04068 21.5321 1.77742 23.9684 1.63538 28.3285L1.63043 28.4804H1.78235H28.2176H28.3696L28.3646 28.3286C28.2226 23.9516 26.9592 21.5317 24.9307 20.129ZM4.1948 19.038L4.19526 19.0377C6.83639 17.2162 10.5878 16.8137 15 16.8137C19.4115 16.8137 23.1637 17.2326 25.8053 19.0381C28.5015 20.8827 29.8529 24.0742 29.8529 29.1667V29.8529H0.147056V29.1667C0.147056 24.0742 1.49851 20.8826 4.1948 19.038ZM11.1555 3.02422C10.1343 3.98875 9.55883 5.29878 9.55883 6.66667C9.55883 8.03455 10.1343 9.34459 11.1555 10.3091C12.1765 11.2734 13.5595 11.8137 15 11.8137C16.4405 11.8137 17.8235 11.2734 18.8445 10.3091C19.8657 9.34458 20.4412 8.03455 20.4412 6.66667C20.4412 5.29878 19.8657 3.98875 18.8445 3.02422C17.8235 2.05996 16.4405 1.51961 15 1.51961C13.5595 1.51961 12.1765 2.05996 11.1555 3.02422ZM10.1096 2.05953C11.4053 0.835866 13.1643 0.147056 15 0.147056C16.8357 0.147056 18.5947 0.835866 19.8904 2.05953C21.1857 3.28293 21.9118 4.94036 21.9118 6.66667C21.9118 8.39297 21.1857 10.0504 19.8904 11.2738C18.5947 12.4975 16.8357 13.1863 15 13.1863C13.1643 13.1863 11.4053 12.4975 10.1096 11.2738C8.81427 10.0504 8.08823 8.39297 8.08823 6.66667C8.08823 4.94036 8.81427 3.28293 10.1096 2.05953Z" fill="#E9718B" stroke="#E9718B" stroke-width="0.294111"/>
+  <path d="M24.9307 20.129L24.93 20.1286C22.7184 18.6172 19.4113 18.1863 15 18.1863C10.5888 18.1863 7.29947 18.6005 5.0526 20.1284L5.05115 20.1294C3.04068 21.5321 1.77742 23.9684 1.63538 28.3285L1.63043 28.4804H1.78235H28.2176H28.3696L28.3646 28.3286C28.2226 23.9516 26.9592 21.5317 24.9307 20.129ZM4.1948 19.038L4.19526 19.0377C6.83639 17.2162 10.5878 16.8137 15 16.8137C19.4115 16.8137 23.1637 17.2326 25.8053 19.0381C28.5015 20.8827 29.8529 24.0742 29.8529 29.1667V29.8529H0.147056V29.1667C0.147056 24.0742 1.49851 20.8826 4.1948 19.038ZM11.1555 3.02422C10.1343 3.98875 9.55883 5.29878 9.55883 6.66667C9.55883 8.03455 10.1343 9.34459 11.1555 10.3091C12.1765 11.2734 13.5595 11.8137 15 11.8137C16.4405 11.8137 17.8235 11.2734 18.8445 10.3091C19.8657 9.34458 20.4412 8.03455 20.4412 6.66667C20.4412 5.29878 19.8657 3.98875 18.8445 3.02422C17.8235 2.05996 16.4405 1.51961 15 1.51961C13.5595 1.51961 12.1765 2.05996 11.1555 3.02422ZM10.1096 2.05953C11.4053 0.835866 13.1643 0.147056 15 0.147056C16.8357 0.147056 18.5947 0.835866 19.8904 2.05953C21.1857 3.28293 21.9118 4.94036 21.9118 6.66667C21.9118 8.39297 21.1857 10.0504 19.8904 11.2738C18.5947 12.4975 16.8357 13.1863 15 13.1863C13.1643 13.1863 11.4053 12.4975 10.1096 11.2738C8.81427 10.0504 8.08823 8.39297 8.08823 6.66667C8.08823 4.94036 8.81427 3.28293 10.1096 2.05953Z" fill="#6d28d9" stroke="#6d28d9" stroke-width="0.294111"/>
 </svg>
 
                   </span>
@@ -17510,9 +17517,9 @@
                 <div id="pink-icon-account">
                     <div class="header_icon_with_text">
                         <svg class="icon icon-cart" aria-hidden="true" focusable="false" width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M9.22118 6.96C9.22118 5.9734 9.63616 5.0272 10.3748 4.32956C11.1135 3.63193 12.1154 3.24 13.16 3.24C14.2046 3.24 15.2065 3.63193 15.9452 4.32956C16.6838 5.0272 17.0988 5.9734 17.0988 6.96C17.0988 7.94661 16.6838 8.8928 15.9452 9.59044C15.2065 10.2881 14.2046 10.68 13.16 10.68C12.1154 10.68 11.1135 10.2881 10.3748 9.59044C9.63616 8.8928 9.22118 7.94661 9.22118 6.96ZM13.16 2C11.7671 2 10.4313 2.52257 9.44644 3.45275C8.46154 4.38293 7.90824 5.64453 7.90824 6.96C7.90824 8.27547 8.46154 9.53707 9.44644 10.4672C10.4313 11.3974 11.7671 11.92 13.16 11.92C14.5529 11.92 15.8887 11.3974 16.8736 10.4672C17.8585 9.53707 18.4118 8.27547 18.4118 6.96C18.4118 5.64453 17.8585 4.38293 16.8736 3.45275C15.8887 2.52257 14.5529 2 13.16 2ZM20.4862 17.066C21.9567 18.0828 22.8889 19.8436 22.9939 23.08H3.32607C3.43111 19.856 4.36329 18.0828 5.82066 17.066C7.46184 15.95 9.87765 15.64 13.16 15.64C16.4424 15.64 18.8713 15.9624 20.4862 17.066ZM13.16 14.4C9.87765 14.4 7.05482 14.6976 5.05915 16.074C3.01096 17.4752 2 19.8932 2 23.7V24.32H24.32V23.7C24.32 19.8932 23.309 17.4752 21.2608 16.074C19.2652 14.71 16.4424 14.4 13.16 14.4Z" fill="#E9718B" stroke="#E9718B" stroke-width="0.27"/>
+    <path d="M9.22118 6.96C9.22118 5.9734 9.63616 5.0272 10.3748 4.32956C11.1135 3.63193 12.1154 3.24 13.16 3.24C14.2046 3.24 15.2065 3.63193 15.9452 4.32956C16.6838 5.0272 17.0988 5.9734 17.0988 6.96C17.0988 7.94661 16.6838 8.8928 15.9452 9.59044C15.2065 10.2881 14.2046 10.68 13.16 10.68C12.1154 10.68 11.1135 10.2881 10.3748 9.59044C9.63616 8.8928 9.22118 7.94661 9.22118 6.96ZM13.16 2C11.7671 2 10.4313 2.52257 9.44644 3.45275C8.46154 4.38293 7.90824 5.64453 7.90824 6.96C7.90824 8.27547 8.46154 9.53707 9.44644 10.4672C10.4313 11.3974 11.7671 11.92 13.16 11.92C14.5529 11.92 15.8887 11.3974 16.8736 10.4672C17.8585 9.53707 18.4118 8.27547 18.4118 6.96C18.4118 5.64453 17.8585 4.38293 16.8736 3.45275C15.8887 2.52257 14.5529 2 13.16 2ZM20.4862 17.066C21.9567 18.0828 22.8889 19.8436 22.9939 23.08H3.32607C3.43111 19.856 4.36329 18.0828 5.82066 17.066C7.46184 15.95 9.87765 15.64 13.16 15.64C16.4424 15.64 18.8713 15.9624 20.4862 17.066ZM13.16 14.4C9.87765 14.4 7.05482 14.6976 5.05915 16.074C3.01096 17.4752 2 19.8932 2 23.7V24.32H24.32V23.7C24.32 19.8932 23.309 17.4752 21.2608 16.074C19.2652 14.71 16.4424 14.4 13.16 14.4Z" fill="#6d28d9" stroke="#6d28d9" stroke-width="0.27"/>
   </svg>
-                        <span class="small-hide" style="color: #e9718b">Account</span>
+                        <span class="small-hide" style="color: #6d28d9">Account</span>
                     </div>
 
                 </div>
@@ -17963,7 +17970,7 @@
 
                 #silver-toggle:checked~.slider {
                     transform: translateX(0%);
-                    background: linear-gradient(126.94deg, #C8617F -11.29%, #8C2241 97.48%);
+                    background: linear-gradient(126.94deg, #6d28d9 -11.29%, #4c1d95 97.48%);
                     border: 1px solid linear-gradient(125.49deg, #FFFFFF 17.2%, #A5A5A5 60.34%, #E4E4E4 98.59%);
                 }
 
@@ -19340,7 +19347,7 @@
                     }
                 }
             </style>
-            <div class="color-background-1 isolate gradient" style="background:#fdeddd">
+            <div class="color-background-1 isolate gradient" style="background:#f3ebfc">
                 <div class="collection section-template--23960226005154__featured_collection_iVVqEr-padding">
 
                     <slider-component id="slider-template--23960226005154__featured_collection_iVVqEr" class="slider-mobile-gutter slider-component-desktop scroll-trigger animate--slide-in">
@@ -25830,7 +25837,7 @@
                     }
                 }
             </style>
-            <div class="color-background-1 isolate gradient" style="background:#ffe3d3">
+            <div class="color-background-1 isolate gradient" style="background:#ebe1f9">
                 <div class="collection section-template--23960226005154__featured_collection_qg4aCp-padding">
 
                     <slider-component id="slider-template--23960226005154__featured_collection_qg4aCp" class="slider-mobile-gutter page-width-desktop scroll-trigger animate--slide-in">
@@ -34645,7 +34652,7 @@
             }
 
             .about-giva {
-                background-color: #ffdde4;
+                background-color: #f3ebfc;
                 display: flex;
                 justify-content: center;
                 text-align: center;
@@ -35720,11 +35727,11 @@
                 <text x="91" y="82" text-anchor="middle" font-weight="900" font-size="50" fill="#fff" textLength="128" lengthAdjust="spacingAndGlyphs">15% OFF</text>
               </g>
               <g transform="translate(90 67)">
-                <circle r="28" fill="#5A1A31" stroke="#fff" stroke-opacity=".92" stroke-width="2.5" filter="url(#OfferPopupShadow)"/>
+                <circle r="28" fill="#3b0764" stroke="#fff" stroke-opacity=".92" stroke-width="2.5" filter="url(#OfferPopupShadow)"/>
                 <path d="M-6.5 -3V-7.5a6.5 6.5 0 0 1 13 0V-3" fill="none" stroke="#F3D488" stroke-width="3.6" stroke-linecap="round"/>
                 <rect x="-11.5" y="-3.5" width="23" height="18" rx="4.5" fill="#F3D488"/>
-                <circle cx="0" cy="4.2" r="2.6" fill="#5A1A31"/>
-                <rect x="-1.2" y="5" width="2.4" height="5.5" rx="1.2" fill="#5A1A31"/>
+                <circle cx="0" cy="4.2" r="2.6" fill="#3b0764"/>
+                <rect x="-1.2" y="5" width="2.4" height="5.5" rx="1.2" fill="#3b0764"/>
               </g>
             </g>
             <text data-show="revealed" x="91" y="82" text-anchor="middle" filter="url(#OfferPopupShadow)" font-weight="900" font-size="50" fill="#fff" textLength="128" lengthAdjust="spacingAndGlyphs">15% OFF</text>
